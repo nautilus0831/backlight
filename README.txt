@@ -64,7 +64,7 @@
   · 프로필·활동·작업물 이미지(selfi.png, likelionhackathon.png, readup.png, work1~4): 본인 제작 및 프로젝트 캡처
 
 ■ 배포 주소
-- (배포했다면 여기에 주소)
+- https://nautilus0831.github.io/backlight/
 
 [AI 사용 서약]
 본 과제의 코드, 디자인, 글은 생성형 AI(ChatGPT, Claude,
