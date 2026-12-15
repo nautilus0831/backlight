@@ -516,6 +516,49 @@ header.bar .plus
 {
     width:auto;
 }
+@media screen and (min-width: 769px) and (max-width: 1200px)
+{
+    #section1>h1
+    {
+        font-size : 150px;
+    }
+    .Large
+    {
+        font-size : 36px;
+        margin-left : 10%;
+    }
+    .small
+    {
+        margin-right : 10%
+    }
+    nav a
+    {
+        font-size : 40px;
+    }
+    header.bar a
+    {
+        font-size : 22px;
+    }
+    .work1
+    {
+        gap : 60px;
+        margin-left :15%;
+    }
+    .work2
+    {
+        margin-left : 5%;
+        gap :60px;
+    }
+    .work3
+    {
+        gap : 180px;
+        margin-left : 10%;
+    }
+    #contact p
+    {
+        font-size : 20px;
+    }
+}
 @media screen and (max-width: 768px)
 {
     img
@@ -677,7 +720,7 @@ header.bar .plus
     }
     .work>h2
     {
-        font-size : 26px;
+        font-size : 40px;
     }
     .work1, .work3
     {
@@ -719,6 +762,7 @@ header.bar .plus
     .work4
     {
         margin-top : 80px;
+        margin-bottom : 100px;
     }
     .work4>div
     {
@@ -727,11 +771,11 @@ header.bar .plus
     }
     .work4>p
     {
-        font-size : 40px;
+        font-size : 30px;
     }
     #pc, #mobile
     {
-        font-size : 30px;
+        font-size : 20px;
     }
     #toss1, #toss2, #toss3, #toss4
     {
