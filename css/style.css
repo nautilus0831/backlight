@@ -421,6 +421,7 @@ header.bar p
 #section5
 {
     margin-bottom : 200px;
+    scroll-margin-top : 150px;
 }
 #section5>p
 {
@@ -636,7 +637,7 @@ header.bar .plus
     {
         transform: rotate(90deg);
     }
-    #section3, #section4
+    #section3, #section4, #section5
     {
         scroll-margin-top : 70px;
     }
